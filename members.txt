@@ -1,0 +1,21 @@
+MemberID,Name,Contact Details,Membership Status
+2500001,Ian Chong,012-9988776,Active
+2500002,Jasmine Kaur,013-4455667,Pending
+2500003,Kevin Tan,014-6677889,Active
+2500004,Linda Goh,011-2233445,Suspended
+2500005,Mohd Azlan,017-5566778,Inactive
+2500006,Nur Aisyah,019-3344556,Active
+2500007,Ong Wei Jie,018-7788990,Active
+2500008,Priya Nair,016-1122334,Pending
+2500009,Quentin Yap,012-4455667,Active
+2500010,Rachel Lim,013-9988776,Inactive
+2500011,Samuel Tan,014-2233445,Suspended
+2500012,Tan Mei Ling,011-6677889,Active
+2500013,Umar Hakim,017-8899001,Active
+2500014,Vanessa Teo,019-5566778,Pending
+2500015,Wong Kai Xin,018-3344556,Active
+2500016,Beh Jo Ee,0127377883,Active
+2534226,Lim Cze Shan,012-3456789,Active
+2527575,Josphine Tan,012-1111111,Active
+2550774,Jeff Ng,012-3333333,Active
+2552131,Tan Zhi Yong,012-5555555,Active

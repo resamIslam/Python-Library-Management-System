@@ -1,0 +1,43 @@
+Book ID,Title,Author,Availability Status
+0001,Harry Potter and the Philosopher’s Stone,J.K. Rowling,Available
+0002,Harry Potter and the Chamber of Secrets,J.K. Rowling,Available
+0003,Harry Potter and the Prisoner of Azkaban (1999),J.K. Rowling,Available
+0004,Harry Potter and the Goblet of Fire (2000),J.K. Rowling,Available
+0005,Harry Potter and the Order of the Phoenix (2003),J.K. Rowling,Available
+0006,Harry Potter and the Half-Blood Prince (2005),J.K. Rowling,Available
+0007,Harry Potter and the Deathly Hallows (2007),J.K. Rowling,Available
+0008,Harry Potter and the Cursed Child,J.K. Rowling,Available
+0009,Don Quixote,Miguel de Cervantes,Available
+0010,Alice's Adventures in Wonderland,Lewis Carroll,Available
+0011,The Adventures of Huckleberry Finn,Mark Twain,Available
+0012,Pride and Prejudice,Jane Austen,Available
+0013,Wuthering Heights,Emily Brontë,Available
+0014,Jane Eyre,Charlotte Brontë,Available
+0015,Moby Dick,Herman Melville,Available
+0016,The Scarlet Letter,Nathaniel Hawthorne,Available
+0017,A Christmas Carol,Charles Dickens,Available
+0018,Little Women,Louisa May Alcott,Available
+0019,The Hobbit,J.R.R. Tolkien,Available
+0020,Frankenstein,Mary Shelley,Available
+0021,To Kill a Mockingbird,Harper Lee,Available
+0022,Animal Farm,George Orwell,Available
+0023,The Great Gatsby,F. Scott Fitzgerald,Available
+0024,The Little Prince,Antoine de Saint-Exupéry,Available
+0025,War and Peace,Leo Tolstoy,Available
+0026,Dracula,Bram Stoker,Available
+0027,Brave New World,Aldous Huxley,Available
+0028,Crime and Punishment,Fyodor Dostoyevsky,Available
+0029,The Catcher in the Rye,J.D. Salinger,Available
+0030,Fahrenheit 451,Ray Bradbury,Available
+0031,The Picture of Dorian Gray,Oscar Wilde,Available
+0032,The Grapes of Wrath,John Steinbeck,Available
+0033,The Count of Monte Cristo,Alexandre Dumas,Available
+0034,The Lion and the Witch and the Wardrobe,C.S. Lewis,Available
+0035,One Hundred Years of Solitude,Gabriel García Márquez,Available
+0036,The Alchemist,Paulo Coelho,Available
+0037,The Kite Runner,Khaled Hosseini,Available
+0038,The Book Thief,Markus Zusak,Available
+0039,The Hunger Games,Suzanne Collins,Available
+0040,Life of Pi,Yann Martel,Available
+0041,To Kill a Mockingbird,Harper Lee,Available
+0042,The Lord of the Rings,J.R.R. Tolkiene,Available
